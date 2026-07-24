@@ -1,0 +1,7 @@
+{
+    "type": "currency",
+    "base": "USD",
+    "target": "BDT",
+    "rate": 123.45,
+    "time": "2026-07-24 11:16:46"
+}
